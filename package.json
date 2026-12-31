@@ -10,7 +10,7 @@
     "start:api": "node --experimental-strip-types server/index.ts"
   },
   "dependencies": {
-    "hono": "^4.7.4",
+    "hono": "^5.0.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
